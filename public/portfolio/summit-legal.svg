@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" fill="none">
+  <rect width="800" height="500" rx="12" fill="#0A0F1D"/>
+  <rect x="0" y="0" width="800" height="40" fill="#1E293B" rx="12"/>
+  <circle cx="25" cy="20" r="5" fill="#EF4444"/>
+  <circle cx="42" cy="20" r="5" fill="#F59E0B"/>
+  <circle cx="59" cy="20" r="5" fill="#10B981"/>
+  <rect x="240" y="10" width="320" height="20" rx="4" fill="#0A0F1D"/>
+  <text x="400" y="24" fill="#94A3B8" font-family="sans-serif" font-size="11" text-anchor="middle">summitlegal.io — Tech Venture Legal Counsel</text>
+
+  <rect x="30" y="60" width="740" height="410" rx="8" fill="#151E33"/>
+  <text x="60" y="110" fill="#38BDF8" font-family="sans-serif" font-size="11" font-weight="600">STARTUP COUNSEL &amp; VENTURE LEGAL</text>
+  <text x="60" y="150" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="28" font-weight="bold">Legal Infrastructure for</text>
+  <text x="60" y="185" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="28" font-weight="bold">Venture-Backed Founders</text>
+  
+  <rect x="60" y="220" width="320" height="120" rx="6" fill="#0A0F1D"/>
+  <text x="80" y="250" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="bold">Incorporation &amp; SAFE Notes</text>
+  <text x="80" y="275" fill="#94A3B8" font-family="sans-serif" font-size="12">Structured cap table formation and founder equity vesting.</text>
+  <text x="80" y="315" fill="#38BDF8" font-family="sans-serif" font-size="11" font-weight="600">Explore Practice Area →</text>
+
+  <rect x="410" y="220" width="320" height="120" rx="6" fill="#0A0F1D"/>
+  <text x="430" y="250" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="bold">Commercial IP &amp; SaaS Contracts</text>
+  <text x="430" y="275" fill="#94A3B8" font-family="sans-serif" font-size="12">Enterprise customer master services agreements (MSAs).</text>
+  <text x="430" y="315" fill="#38BDF8" font-family="sans-serif" font-size="11" font-weight="600">Explore Practice Area →</text>
+
+  <rect x="60" y="370" width="670" height="70" rx="6" fill="#0A0F1D"/>
+  <text x="80" y="410" fill="#10B981" font-family="sans-serif" font-size="13" font-weight="600">✓ Fully Accessible (WCAG 2.1 AA Compliant) · Zero Technical Debt · Sub-second page speed</text>
+</svg>

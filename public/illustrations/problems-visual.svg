@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500" fill="none">
+  <rect width="600" height="500" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  
+  <!-- Browser Chrome Top Bar -->
+  <rect x="0" y="0" width="600" height="42" fill="#FFFFFF" rx="12"/>
+  <line x1="0" y1="42" x2="600" y2="42" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="24" cy="21" r="5" fill="#E2E8F0"/>
+  <circle cx="40" cy="21" r="5" fill="#E2E8F0"/>
+  <circle cx="56" cy="21" r="5" fill="#E2E8F0"/>
+  <rect x="180" y="11" width="240" height="20" rx="4" fill="#F1F5F9"/>
+  <text x="300" y="25" fill="#64748B" font-family="'Space Grotesk', sans-serif" font-size="11" text-anchor="middle">tech-health-diagnostic.io</text>
+
+  <!-- Diagnostic Panel Left -->
+  <rect x="32" y="66" width="250" height="395" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="52" y="100" fill="#0F172A" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700">TECHNICAL BOTTLENECKS</text>
+  
+  <!-- Issue 1 -->
+  <rect x="52" y="120" width="210" height="60" rx="6" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="68" y="142" fill="#991B1B" font-family="sans-serif" font-size="11" font-weight="700">⚠️ Opaque Velocity</text>
+  <text x="68" y="162" fill="#7F1D1D" font-family="sans-serif" font-size="10">Unknown blockers &amp; arbitrary delays</text>
+
+  <!-- Issue 2 -->
+  <rect x="52" y="192" width="210" height="60" rx="6" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="68" y="214" fill="#991B1B" font-family="sans-serif" font-size="11" font-weight="700">⚠️ Abandoned Codebase</text>
+  <text x="68" y="234" fill="#7F1D1D" font-family="sans-serif" font-size="10">Zero docs, missing credentials</text>
+
+  <!-- Issue 3 -->
+  <rect x="52" y="264" width="210" height="60" rx="6" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="68" y="286" fill="#991B1B" font-family="sans-serif" font-size="11" font-weight="700">⚠️ Scaling Failures</text>
+  <text x="68" y="306" fill="#7F1D1D" font-family="sans-serif" font-size="10">Database deadlocks at ₹5 Cr scale</text>
+
+  <!-- Issue 4 -->
+  <rect x="52" y="336" width="210" height="60" rx="6" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="68" y="358" fill="#991B1B" font-family="sans-serif" font-size="11" font-weight="700">⚠️ Management Burnout</text>
+  <text x="68" y="378" fill="#7F1D1D" font-family="sans-serif" font-size="10">Managing devs instead of growth</text>
+
+  <!-- Resolution Panel Right -->
+  <rect x="306" y="66" width="262" height="395" rx="8" fill="#0F172A"/>
+  <text x="330" y="100" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700">MAURYAN PARTNERSHIP</text>
+  
+  <rect x="330" y="125" width="214" height="65" rx="6" fill="#1E293B" stroke="#334155"/>
+  <text x="346" y="150" fill="#F59E0B" font-family="sans-serif" font-size="11" font-weight="700">✓ Transparent Sprints</text>
+  <text x="346" y="172" fill="#94A3B8" font-family="sans-serif" font-size="10">Weekly demos &amp; clean staging</text>
+
+  <rect x="330" y="202" width="214" height="65" rx="6" fill="#1E293B" stroke="#334155"/>
+  <text x="346" y="227" fill="#F59E0B" font-family="sans-serif" font-size="11" font-weight="700">✓ 100% Code Ownership</text>
+  <text x="346" y="249" fill="#94A3B8" font-family="sans-serif" font-size="10">You own every repo &amp; DNS record</text>
+
+  <rect x="330" y="279" width="214" height="65" rx="6" fill="#1E293B" stroke="#334155"/>
+  <text x="346" y="304" fill="#F59E0B" font-family="sans-serif" font-size="11" font-weight="700">✓ High-Throughput Core</text>
+  <text x="346" y="326" fill="#94A3B8" font-family="sans-serif" font-size="10">Engineered for seamless scale</text>
+
+  <rect x="330" y="356" width="214" height="65" rx="6" fill="#1E293B" stroke="#334155"/>
+  <text x="346" y="381" fill="#F59E0B" font-family="sans-serif" font-size="11" font-weight="700">✓ Complete Tech Relief</text>
+  <text x="346" y="403" fill="#94A3B8" font-family="sans-serif" font-size="10">Focus on sales; we handle tech</text>
+</svg>
