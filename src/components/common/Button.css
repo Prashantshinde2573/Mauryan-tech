@@ -5,6 +5,7 @@
   gap: var(--space-2);
   font-family: var(--font-heading);
   font-weight: 600;
+  line-height: 1.35;
   border-radius: var(--radius-md);
   text-decoration: none;
   transition: all var(--transition-fast);
@@ -24,24 +25,25 @@
   transform: translateX(4px);
 }
 
-/* Sizes */
+/* Sizes — 18px Tier */
 .btn-sm {
-  padding: 0.5rem 1rem;
-  font-size: var(--text-xs);
-  letter-spacing: 0.01em;
+  padding: 0.45rem 1rem;
+  font-size: var(--text-small);
+  letter-spacing: -0.005em;
   border-radius: var(--radius-sm);
 }
 
 .btn-md {
-  padding: 0.75rem 1.5rem;
-  font-size: var(--text-sm);
+  padding: 0.68rem 1.45rem;
+  font-size: var(--text-small);
   letter-spacing: -0.01em;
   border-radius: var(--radius-md);
 }
 
 .btn-lg {
-  padding: 0.95rem 2rem;
-  font-size: var(--text-base);
+  padding: 0.85rem 1.95rem;
+  font-size: var(--text-small);
+  font-weight: 700;
   letter-spacing: -0.01em;
   border-radius: var(--radius-md);
 }

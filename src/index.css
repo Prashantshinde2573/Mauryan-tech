@@ -73,31 +73,38 @@
   --font-heading: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
-  /* Fluid Font Sizes */
-  --text-xs: 0.75rem;
-  --text-sm: 0.875rem;
-  --text-base: 1rem;
-  --text-lg: 1.125rem;
-  --text-xl: 1.25rem;
-  --text-2xl: clamp(1.35rem, 2vw + 0.5rem, 1.75rem);
-  --text-3xl: clamp(1.75rem, 2.5vw + 0.5rem, 2.25rem);
-  --text-4xl: clamp(2.25rem, 3.5vw + 0.5rem, 3rem);
-  --text-display: clamp(2.5rem, 5vw + 0.5rem, 4rem);
+  /* Exact 4-Tier Typography Hierarchy Scale */
+  --text-hero: clamp(2.375rem, 5vw, 4.375rem);       /* Mobile 38px -> Desktop 70px Hero H1 */
+  --text-section: clamp(1.875rem, 3.5vw, 3.125rem);  /* Mobile 30px -> Desktop 50px Section H2 */
+  --text-body: clamp(1.0625rem, 1.1vw + 0.8rem, 1.375rem);   /* Mobile 17px -> Desktop 22px Body/Descriptive */
+  --text-small: clamp(0.9375rem, 0.6vw + 0.75rem, 1.125rem); /* Mobile 15px -> Desktop 18px Small/Meta/Buttons */
 
-  /* Spacing Scale */
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-5: 1.25rem;
-  --space-6: 1.5rem;
-  --space-8: 2rem;
-  --space-10: 2.5rem;
-  --space-12: 3rem;
-  --space-16: 4rem;
-  --space-20: 5rem;
-  --space-24: 6rem;
-  --space-32: 8rem;
+  /* Token Aliases */
+  --text-display: var(--text-hero);                  /* 70px */
+  --text-4xl: var(--text-section);                   /* 50px */
+  --text-3xl: var(--text-section);                   /* 50px */
+  --text-2xl: clamp(1.45rem, 1.8vw + 0.6rem, 1.875rem); /* 24px–30px Sub-headings */
+  --text-xl: clamp(1.3rem, 1.3vw + 0.6rem, 1.5rem);     /* 21px–24px */
+  --text-lg: var(--text-body);                       /* 22px */
+  --text-md: var(--text-body);                       /* 22px */
+  --text-base: var(--text-body);                     /* 22px */
+  --text-sm: var(--text-small);                      /* 18px */
+  --text-xs: var(--text-small);                      /* 18px */
+
+  /* Systematic Spacing Scale */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+  --space-30: 7.5rem;   /* 120px */
 
   /* Layout & Sizing */
   --container-max: 1200px;
@@ -149,6 +156,7 @@ body {
   display: flex;
   flex-direction: column;
   overflow-x: hidden;
+  font-size: var(--text-base);
 }
 
 #root {
@@ -161,9 +169,10 @@ body {
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
   color: var(--color-text-primary);
-  line-height: 1.2;
+  line-height: 1.15;
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
 }
 
 p {
@@ -212,8 +221,8 @@ button {
   max-width: var(--container-max);
   margin-left: auto;
   margin-right: auto;
-  padding-left: var(--space-6);
-  padding-right: var(--space-6);
+  padding-left: var(--space-8);
+  padding-right: var(--space-8);
 }
 
 .container-narrow {
@@ -221,13 +230,19 @@ button {
   max-width: var(--container-narrow);
   margin-left: auto;
   margin-right: auto;
-  padding-left: var(--space-6);
-  padding-right: var(--space-6);
+  padding-left: var(--space-8);
+  padding-right: var(--space-8);
 }
 
 .section {
-  padding-top: var(--space-20);
-  padding-bottom: var(--space-20);
+  padding-top: var(--space-24);
+  padding-bottom: var(--space-24);
+  position: relative;
+}
+
+.section-sm {
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
   position: relative;
 }
 
@@ -329,6 +344,16 @@ button {
 
 /* Responsive Media Queries */
 @media (max-width: 1024px) {
+  .section {
+    padding-top: var(--space-20);
+    padding-bottom: var(--space-20);
+  }
+
+  .container, .container-narrow {
+    padding-left: var(--space-6);
+    padding-right: var(--space-6);
+  }
+
   .grid-4 {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -338,14 +363,22 @@ button {
 }
 
 @media (max-width: 768px) {
+  html {
+    font-size: 15.5px;
+  }
+
+  body {
+    font-size: 1rem;
+  }
+
   .section {
-    padding-top: var(--space-12);
-    padding-bottom: var(--space-12);
+    padding-top: var(--space-16);
+    padding-bottom: var(--space-16);
   }
   
   .container, .container-narrow {
-    padding-left: var(--space-4);
-    padding-right: var(--space-4);
+    padding-left: var(--space-6);
+    padding-right: var(--space-6);
   }
 
   .grid-2, .grid-3, .grid-4 {

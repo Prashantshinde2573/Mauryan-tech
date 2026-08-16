@@ -8,24 +8,26 @@
 
 .case-studies-hero-title,
 .cs-detail-title {
-  font-size: var(--text-display);
+  font-size: var(--text-section);
   font-weight: 700;
   color: var(--color-text-primary);
   line-height: 1.15;
+  letter-spacing: -0.025em;
   margin-top: var(--space-2);
-  margin-bottom: var(--space-4);
+  margin-bottom: var(--space-3);
 }
 
 .case-studies-hero-subtitle,
 .cs-detail-summary {
-  font-size: var(--text-lg);
+  font-size: var(--text-body);
   color: var(--color-text-secondary);
   line-height: 1.6;
+  max-width: 680px;
 }
 
 .back-link {
   font-family: var(--font-heading);
-  font-size: var(--text-sm);
+  font-size: var(--text-small);
   font-weight: 600;
   color: var(--color-accent);
   margin-bottom: var(--space-4);
@@ -40,7 +42,7 @@
 }
 
 .cs-industry-badge {
-  font-size: var(--text-xs);
+  font-size: var(--text-small);
   font-weight: 600;
   color: var(--color-text-muted);
   background-color: var(--color-bg-subtle);
@@ -53,7 +55,7 @@
 .case-studies-grid {
   display: flex;
   flex-direction: column;
-  gap: var(--space-12);
+  gap: var(--space-10);
 }
 
 .case-study-card {
@@ -92,7 +94,7 @@
   background-color: rgba(15, 23, 42, 0.85);
   backdrop-filter: blur(4px);
   color: #FFFFFF;
-  font-size: var(--text-xs);
+  font-size: var(--text-small);
   font-weight: 600;
   padding: 0.3rem 0.75rem;
   border-radius: var(--radius-full);
@@ -100,7 +102,7 @@
 }
 
 .case-study-body {
-  padding: var(--space-8);
+  padding: 2rem;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -115,22 +117,25 @@
 
 .case-study-client {
   font-family: var(--font-heading);
-  font-size: var(--text-xs);
+  font-size: var(--text-small);
   font-weight: 700;
   color: var(--color-accent);
   text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
 
 .case-study-industry {
-  font-size: var(--text-xs);
+  font-size: var(--text-small);
   color: var(--color-text-muted);
 }
 
 .case-study-title {
-  font-size: var(--text-2xl);
+  font-family: var(--font-heading);
+  font-size: clamp(1.35rem, 1.8vw, 1.75rem);
   font-weight: 700;
   line-height: 1.25;
-  margin-bottom: var(--space-3);
+  letter-spacing: -0.015em;
+  margin-bottom: var(--space-2);
 }
 
 .case-study-title a {
@@ -142,10 +147,10 @@
 }
 
 .case-study-summary {
-  font-size: var(--text-base);
+  font-size: var(--text-body);
   color: var(--color-text-secondary);
   line-height: 1.6;
-  margin-bottom: var(--space-6);
+  margin-bottom: var(--space-4);
 }
 
 .case-study-stats-row {
@@ -156,7 +161,7 @@
   background-color: var(--color-bg-subtle);
   border-radius: var(--radius-lg);
   border: 1px solid var(--color-border);
-  margin-bottom: var(--space-6);
+  margin-bottom: var(--space-4);
 }
 
 .case-stat-item {
@@ -166,13 +171,14 @@
 
 .case-stat-val {
   font-family: var(--font-heading);
-  font-size: var(--text-xl);
+  font-size: var(--text-2xl);
   font-weight: 700;
   color: var(--color-accent);
+  line-height: 1.15;
 }
 
 .case-stat-lbl {
-  font-size: var(--text-xs);
+  font-size: var(--text-small);
   color: var(--color-text-muted);
 }
 
@@ -181,7 +187,7 @@
   align-items: center;
   gap: var(--space-1);
   font-family: var(--font-heading);
-  font-size: var(--text-sm);
+  font-size: var(--text-small);
   font-weight: 700;
   color: var(--color-accent);
   transition: color var(--transition-fast);
@@ -254,9 +260,11 @@
 }
 
 .cs-section-heading {
+  font-family: var(--font-heading);
   font-size: var(--text-2xl);
   font-weight: 700;
   color: var(--color-text-primary);
+  line-height: 1.25;
 }
 
 .cs-bullet-list {
@@ -270,7 +278,7 @@
   display: flex;
   align-items: flex-start;
   gap: var(--space-3);
-  font-size: var(--text-base);
+  font-size: var(--text-body);
   color: var(--color-text-secondary);
   line-height: 1.6;
 }
@@ -279,7 +287,7 @@
   color: #EF4444;
   font-weight: bold;
   margin-top: 2px;
-  font-size: 1rem;
+  font-size: var(--text-body);
 }
 
 .bullet-check {
@@ -305,7 +313,7 @@
 
 .cs-quote-text {
   font-family: var(--font-heading);
-  font-size: var(--text-lg);
+  font-size: var(--text-body);
   font-weight: 600;
   color: var(--color-text-primary);
   line-height: 1.6;
@@ -315,7 +323,7 @@
 .cs-quote-author-info {
   display: flex;
   flex-direction: column;
-  font-size: var(--text-sm);
+  font-size: var(--text-small);
   color: var(--color-text-secondary);
 }
 
